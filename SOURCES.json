@@ -1,0 +1,106 @@
+{
+  "candidate_head": "90dd221d4f5bf850a5044ccf6b594c5f0168bf0b",
+  "candidate_tree_reported": "8d2993a2a8f126d3f4d76400666a1abdbedc4fd8",
+  "origin_archive_sha256": "502e547b7981883084b3bcae435a15f3d279d07363aa492341422814ac793544",
+  "origin_archive_manifest": "238/238 verified; source entries byte-pinned by archive manifest, full historical Git tree not rebuilt for this edition",
+  "source_files": [
+    {
+      "file": "smecash/exact.py",
+      "origin_archive_path": "app/poc3_product/exact.py",
+      "mode": "exact_file",
+      "sha256": "c587d969782dd5c96fd6ce1b931056863c68eb81a6fab8916a08f847c559a052"
+    },
+    {
+      "file": "smecash/check.py",
+      "origin_archive_path": "app/poc3_product/worksheet.py",
+      "origin_file_sha256": "1aa8d6bb2808490d122b252cf9d9ae9e6f47f2dc478116382c4a765b6b11caa2",
+      "mode": "exact_ranges_with_separate_scaffold",
+      "ranges": [
+        {
+          "name": "FieldError",
+          "start": 18,
+          "end": 21,
+          "sha256": "0188313cb081e85bf8c3799f8844ec12c8387b4ca233a24fedbb6a5550fb4bed"
+        },
+        {
+          "name": "check",
+          "start": 24,
+          "end": 26,
+          "sha256": "2df129e616373a7c25639a10bef4c754f8a7706ac9c3040132a04d2b2434d3ce"
+        }
+      ],
+      "sha256": "a1c82425ecb1e6310c0ac1f2c6448b1ce93f2cd5151f00e26140171b1ae49f6d"
+    },
+    {
+      "file": "smecash/term_core.py",
+      "origin_archive_path": "app/poc3_product/term.py",
+      "origin_file_sha256": "71c3ab4886c7506d6de82074a07b641791618d5185f234b0a10b3f13d9ce8db5",
+      "mode": "exact_ranges_with_separate_scaffold",
+      "ranges": [
+        {
+          "name": "quote",
+          "start": 12,
+          "end": 20,
+          "sha256": "a9d1acd9bb81fdbecaa155ce698d52a67522477fcfb40aae07599bcb9abeff79"
+        },
+        {
+          "name": "_row",
+          "start": 23,
+          "end": 26,
+          "sha256": "7f540adff00279f7d1e50152a471c93917e9d8be05bd805008402cc52371ed9c"
+        },
+        {
+          "name": "peak",
+          "start": 29,
+          "end": 31,
+          "sha256": "5ab2db8aa2045d647b77fa796ea1a28aaf87257d8ca98187429fdd13be333728"
+        },
+        {
+          "name": "_schedule",
+          "start": 34,
+          "end": 67,
+          "sha256": "668874a97d859aa0325341b878c215a4324825c718ae2cae333765d3f4f8e21e"
+        }
+      ],
+      "sha256": "b587abf10e6680f7f11f702aa8c444800929edaaf174041adb07bcd5a00b0240"
+    },
+    {
+      "file": "smecash/order.py",
+      "origin_archive_path": "app/poc3_product/order.py",
+      "origin_file_sha256": "ad1c70363fc8c2a2bedfff771ff8a75dd4eeafd6d0ee0fe8211e0ffb5ce2f31b",
+      "mode": "exact_ranges_with_separate_scaffold",
+      "ranges": [
+        {
+          "name": "attests",
+          "start": 62,
+          "end": 63,
+          "sha256": "279903bef2379f8a5f1b873be8d528f36bd1549c678ae536b3a7bcb99a6c0a4c"
+        },
+        {
+          "name": "end_month",
+          "start": 180,
+          "end": 182,
+          "sha256": "bb3a7b09529bdf40087c416e4ae1ce042ce928a547aee4620b88a538d2b382be"
+        },
+        {
+          "name": "cash_right",
+          "start": 185,
+          "end": 201,
+          "sha256": "730fbfe8ba13e3a5076966255ecc441dead8aef6165dee397810884b3354242d"
+        },
+        {
+          "name": "compute",
+          "start": 204,
+          "end": 351,
+          "sha256": "bcefa3b5256e97a205aae4117ddf1374b0754c1f17c4e05dca95f9a8fc837473"
+        }
+      ],
+      "sha256": "e30baa17a31a10a2df096843163ffc635ec7216ef7347166231eb223c93be6c0"
+    }
+  ],
+  "new_files": [
+    "smecash/term_adapter.py",
+    "examples/reviewer.py",
+    "tests/test_review.py"
+  ]
+}
